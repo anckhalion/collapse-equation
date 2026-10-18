@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use or cite this work, please cite it as below."
+type: generic
+title: "The Collapse Equation: Predicting Phase Transitions — Reaction-Diffusion Dynamics of Civilizational Systems with Triple-Scale Architecture and Structural Controfase"
+authors:
+  - family-names: Ghioni
+    given-names: Fabio
+    orcid: "https://orcid.org/0009-0009-0415-9434"
+    affiliation: "Ordinative Sciences Foundation Research Labs"
+version: "1.4.1"
+date-released: "2026-10-18"
+doi: 10.5281/zenodo.19932311
+license: CC-BY-4.0
+keywords:
+  - ordinative acceleration constant
+  - attractor signal
+  - phase transitions
+  - reaction-diffusion systems
+  - civilizational dynamics
+  - Ordinative Set Theory
+  - structural Controfase
+  - causal inversion
+references:
+  - type: generic
+    title: "The Direction Problem: On the Causal Origin of Oriented Motion in Complex Systems"
+    authors:
+      - family-names: Ghioni
+        given-names: Fabio
+    doi: 10.5281/zenodo.23444075
+    version: "1.2"
