@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use or cite this work, please cite it as below."
 type: generic
-title: "The Collapse Equation: Predicting Phase Transitions — Reaction-Diffusion Dynamics of Civilizational Systems with Triple-Scale Architecture and Structural Controfase"
+title: "The Collapse Equation: Predicting Phase Transitions — Reaction-Diffusion Dynamics of Civilizational Systems with Triple-Scale Architecture, Multi-Domain Event Twinning, and Structural Controfase"
 authors:
   - family-names: Ghioni
     given-names: Fabio
     orcid: "https://orcid.org/0009-0009-0415-9434"
     affiliation: "Ordinative Sciences Foundation Research Labs"
-version: "1.4.1"
-date-released: "2026-10-18"
+version: "1.5"
+date-released: "2026-12-31"
 doi: 10.5281/zenodo.19932311
 license: CC-BY-4.0
 keywords:
@@ -17,9 +17,12 @@ keywords:
   - phase transitions
   - reaction-diffusion systems
   - civilizational dynamics
+  - multi-domain event twinning
+  - Molchan error diagram
   - Ordinative Set Theory
   - structural Controfase
   - causal inversion
+  - Chronodynamics
 references:
   - type: generic
     title: "The Direction Problem: On the Causal Origin of Oriented Motion in Complex Systems"
@@ -28,3 +31,10 @@ references:
         given-names: Fabio
     doi: 10.5281/zenodo.23444075
     version: "1.2"
+  - type: generic
+    title: "The Collapse Equation: Predicting Phase Transitions (v1.4.1 Pre-Event Frozen Anchor)"
+    authors:
+      - family-names: Ghioni
+        given-names: Fabio
+    doi: 10.5281/zenodo.23444072
+    version: "1.4.1"
